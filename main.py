@@ -1,15 +1,18 @@
 from flask import Flask, request
 from helpers.db import create_db
-from services.botService import BotService
-from services.messsageService import MessageService
-from models.Bot import Bot
-from models.Message import Message
 from controllers.botController import BotController
 from controllers.messageController import MessageController
+from models.Bot import Bot
+from services.botService import BotService
 
 app = Flask(__name__)
 
 create_db()
+
+
+bot = Bot(-1, "reza", 40, 1, "Tehran")
+BotService.add_bot(bot)
+
 
 # Bots
 ###########################################################

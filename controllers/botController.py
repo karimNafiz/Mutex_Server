@@ -7,4 +7,3 @@ class BotController:
         bots_dict = [bot.to_dict() for bot in bots]  
         return jsonify(bots_dict)
 
-
